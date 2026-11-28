@@ -1,0 +1,7 @@
+node_modules/
+frames/
+out/
+*.tmp.png
+parts/*/audio/*.wav
+*.log
+__pycache__/

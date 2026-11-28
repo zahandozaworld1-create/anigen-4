@@ -1,0 +1,44 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>The White Death Part 1</title>
+<style>
+@font-face{font-family:Pop;src:url(/node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2) format('woff2');font-weight:800}
+@font-face{font-family:Pop;src:url(/node_modules/@fontsource/poppins/files/poppins-latin-900-normal.woff2) format('woff2');font-weight:900}
+html,body{margin:0;background:#000;overflow:hidden;width:1080px;height:1920px}
+canvas{position:absolute;left:0;top:0}
+.o{position:absolute;left:0;right:0;text-align:center;font-family:Pop,sans-serif;color:#fff;paint-order:stroke fill;white-space:nowrap;
+   transform-origin:50% 50%;display:none}
+#cap{top:51%;font-weight:800;font-size:124px;line-height:1;-webkit-text-stroke:24px #1b1b1f;letter-spacing:1px;
+   filter:drop-shadow(0 9px 0 rgba(0,0,0,.30)) drop-shadow(0 0 18px rgba(0,0,0,.25))}
+#cap.hl{color:#ffd21f}
+#title{top:12%;filter:drop-shadow(0 12px 0 rgba(0,0,0,.35)) drop-shadow(0 0 30px rgba(0,0,0,.35))}
+#title .the{display:block;font-weight:800;font-size:84px;-webkit-text-stroke:18px #1b1b1f;letter-spacing:8px}
+#title .big{display:block;font-weight:900;font-size:176px;line-height:.95;-webkit-text-stroke:30px #10141c;color:#f4fbff;letter-spacing:2px}
+#title .sub{display:block;margin-top:18px;font-weight:800;font-size:58px;-webkit-text-stroke:14px #1b1b1f;color:#ffd21f}
+#title .pill{display:inline-block;margin-top:26px;padding:10px 38px;border-radius:999px;background:#e23131;font-weight:900;font-size:66px;
+   -webkit-text-stroke:0;color:#fff;transform:rotate(-4deg);box-shadow:0 10px 0 rgba(0,0,0,.35)}
+#chip{top:8.5%;}
+#chip span{display:inline-block;padding:14px 36px;border-radius:22px;background:rgba(18,18,26,.78);font-weight:800;font-size:54px;
+   color:#ffd21f;letter-spacing:2px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#endtxt{top:73%;font-weight:800;font-size:64px;line-height:1.15;-webkit-text-stroke:16px #10141c;white-space:normal;padding:0 70px;
+   filter:drop-shadow(0 8px 0 rgba(0,0,0,.35))}
+#black{top:0;bottom:0;background:#000}
+#next{top:40%;font-weight:900;font-size:76px;-webkit-text-stroke:0;color:#fff;letter-spacing:1px}
+#part2{top:51%}
+#part2 span{display:inline-block;padding:16px 50px;border-radius:999px;background:#ffd21f;color:#111;font-weight:900;font-size:92px;
+   transform:rotate(-3deg);box-shadow:0 12px 0 rgba(0,0,0,.4)}
+.bub{position:absolute;display:none;padding:18px 34px;border-radius:40px;background:#fff;color:#1b1b1f;font:800 58px/1 Pop,sans-serif;
+   white-space:nowrap;box-shadow:0 10px 0 rgba(0,0,0,.25);transform-origin:50% 100%}
+.bub:after{content:"";position:absolute;left:50%;bottom:-26px;margin-left:-18px;border:18px solid transparent;border-top:28px solid #fff;border-bottom:0}
+</style></head>
+<body>
+<div id="cap" class="o"></div>
+<div id="title" class="o"><span class="the">THE</span><span class="big">WHITE<br>DEATH</span><span class="sub">the farmer from the forest</span><span class="pill">PART 1</span></div>
+<div id="chip" class="o"><span></span></div>
+<div id="endtxt" class="o"></div>
+<div id="black" class="o"></div>
+<div id="next" class="o"></div>
+<div id="part2" class="o"><span>PART 2 SOON</span></div>
+<div id="bub0" class="bub"></div><div id="bub1" class="bub"></div><div id="bub2" class="bub"></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="/web/film.js"></script>
+</body></html>
