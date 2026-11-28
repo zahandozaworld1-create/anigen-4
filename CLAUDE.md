@@ -62,3 +62,10 @@ frame renderer all work. The briefs are the two files in `prompts/`. The MUSASHI
 - glTF export converts Blender (x, y, z) → three (x, z, −y): a model's Blender +Y axis ends up along three −Z.
 - `page.setDefaultTimeout(0)` is required in Playwright (frames can exceed 30 s under load).
 - Instanced or merged meshes keep draw calls down; SwiftShader (no GPU) renders at roughly 4–12 s per frame per worker.
+
+## Session start checklist (user's standing rule)
+Every session starts with its background tools active: **OmniRoute** (started by the session hook; check
+`curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:20128/` and run `/usr/local/bin/omniroute-session-init` if it
+is down), the **agent-skills** plugin (use its planning skill), and **graphify** (run `/graphify .` or
+`graphify update .` on this repo first so the knowledge graph is available; if graphify is missing, install it with
+`uv tool install graphifyy && graphify install`).
