@@ -1,0 +1,1385 @@
+{
+ "total": 63.6,
+ "shots": [
+  {
+   "name": "title",
+   "t0": 0.0,
+   "t1": 2.2
+  },
+  {
+   "name": "buddha",
+   "t0": 2.2,
+   "t1": 4.6
+  },
+  {
+   "name": "palm",
+   "t0": 4.6,
+   "t1": 7.2
+  },
+  {
+   "name": "grin",
+   "t0": 7.2,
+   "t1": 9.6
+  },
+  {
+   "name": "leap",
+   "t0": 9.6,
+   "t1": 12.2
+  },
+  {
+   "name": "pillars",
+   "t0": 12.2,
+   "t1": 14.6
+  },
+  {
+   "name": "sign",
+   "t0": 14.6,
+   "t1": 17.2
+  },
+  {
+   "name": "back",
+   "t0": 17.2,
+   "t1": 19.2
+  },
+  {
+   "name": "reveal",
+   "t0": 19.2,
+   "t1": 21.0
+  },
+  {
+   "name": "finger",
+   "t0": 21.0,
+   "t1": 23.4
+  },
+  {
+   "name": "turn",
+   "t0": 23.4,
+   "t1": 25.6
+  },
+  {
+   "name": "slam",
+   "t0": 25.6,
+   "t1": 27.4
+  },
+  {
+   "name": "trapped",
+   "t0": 27.4,
+   "t1": 30.2
+  },
+  {
+   "name": "winter",
+   "t0": 30.2,
+   "t1": 31.8
+  },
+  {
+   "name": "spring",
+   "t0": 31.8,
+   "t1": 33.3
+  },
+  {
+   "name": "rain",
+   "t0": 33.3,
+   "t1": 34.8
+  },
+  {
+   "name": "bird",
+   "t0": 34.8,
+   "t1": 36.4
+  },
+  {
+   "name": "monk",
+   "t0": 36.4,
+   "t1": 38.6
+  },
+  {
+   "name": "free",
+   "t0": 38.6,
+   "t1": 41.0
+  },
+  {
+   "name": "walk",
+   "t0": 41.0,
+   "t1": 43.2
+  },
+  {
+   "name": "trials",
+   "t0": 43.2,
+   "t1": 44.6
+  },
+  {
+   "name": "demons",
+   "t0": 44.6,
+   "t1": 45.8
+  },
+  {
+   "name": "desert",
+   "t0": 45.8,
+   "t1": 46.9
+  },
+  {
+   "name": "river",
+   "t0": 46.9,
+   "t1": 48.4
+  },
+  {
+   "name": "patience",
+   "t0": 48.4,
+   "t1": 52.6
+  },
+  {
+   "name": "temple",
+   "t0": 52.6,
+   "t1": 55.2
+  },
+  {
+   "name": "named",
+   "t0": 55.2,
+   "t1": 57.6
+  },
+  {
+   "name": "peaks",
+   "t0": 57.6,
+   "t1": 61.4
+  },
+  {
+   "name": "black",
+   "t0": 61.4,
+   "t1": 63.6
+  }
+ ],
+ "captions": [
+  {
+   "t0": 2.4,
+   "t1": 2.563,
+   "text": "THE",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 2.563,
+   "t1": 2.862,
+   "text": "BUDDHA",
+   "hl": true,
+   "tilt": 1.5
+  },
+  {
+   "t0": 2.862,
+   "t1": 3.138,
+   "text": "MAKES",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 3.138,
+   "t1": 3.25,
+   "text": "HIM",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 3.25,
+   "t1": 3.362,
+   "text": "AN",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 3.362,
+   "t1": 4.112,
+   "text": "OFFER",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 4.453,
+   "t1": 4.799,
+   "text": "JUMP",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 4.799,
+   "t1": 4.959,
+   "text": "OUT",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 4.959,
+   "t1": 5.038,
+   "text": "OF",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 5.038,
+   "t1": 5.211,
+   "text": "MY",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 5.211,
+   "t1": 6.046,
+   "text": "HAND",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 6.204,
+   "t1": 6.408,
+   "text": "AND",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 6.408,
+   "t1": 6.843,
+   "text": "HEAVEN",
+   "hl": true,
+   "tilt": -2
+  },
+  {
+   "t0": 6.843,
+   "t1": 7.033,
+   "text": "IS",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 7.033,
+   "t1": 7.922,
+   "text": "YOURS",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 8.198,
+   "t1": 8.342,
+   "text": "THE",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 8.342,
+   "t1": 8.703,
+   "text": "MONKEY",
+   "hl": true,
+   "tilt": 0
+  },
+  {
+   "t0": 8.703,
+   "t1": 9.578,
+   "text": "LAUGHS",
+   "hl": true,
+   "tilt": -1.5
+  },
+  {
+   "t0": 9.847,
+   "t1": 10.166,
+   "text": "ONE",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 10.166,
+   "t1": 10.413,
+   "text": "LEAP",
+   "hl": true,
+   "tilt": 1.5
+  },
+  {
+   "t0": 10.413,
+   "t1": 10.779,
+   "text": "CARRIES",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 10.779,
+   "t1": 10.92,
+   "text": "HIM",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 10.92,
+   "t1": 11.026,
+   "text": "TO",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 11.026,
+   "t1": 11.121,
+   "text": "THE",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 11.121,
+   "t1": 11.357,
+   "text": "END",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 11.357,
+   "t1": 11.427,
+   "text": "OF",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 11.427,
+   "t1": 11.51,
+   "text": "THE",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 11.51,
+   "t1": 12.22,
+   "text": "WORLD",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 12.249,
+   "t1": 12.408,
+   "text": "TO",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 12.408,
+   "t1": 12.8,
+   "text": "FIVE",
+   "hl": true,
+   "tilt": -1.5
+  },
+  {
+   "t0": 12.8,
+   "t1": 13.119,
+   "text": "GREAT",
+   "hl": true,
+   "tilt": -2
+  },
+  {
+   "t0": 13.119,
+   "t1": 13.97,
+   "text": "PILLARS",
+   "hl": true,
+   "tilt": 1.5
+  },
+  {
+   "t0": 14.898,
+   "t1": 15.078,
+   "text": "HE",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 15.078,
+   "t1": 15.487,
+   "text": "SIGNS",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 15.487,
+   "t1": 15.655,
+   "text": "HIS",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 15.655,
+   "t1": 16.338,
+   "text": "NAME",
+   "hl": true,
+   "tilt": -1.5
+  },
+  {
+   "t0": 17.098,
+   "t1": 17.374,
+   "text": "THEN",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 17.374,
+   "t1": 17.519,
+   "text": "HE",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 17.519,
+   "t1": 17.867,
+   "text": "JUMPS",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 17.867,
+   "t1": 18.586,
+   "text": "BACK",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 19.656,
+   "t1": 19.836,
+   "text": "BUT",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 19.836,
+   "t1": 19.961,
+   "text": "THE",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 19.961,
+   "t1": 20.861,
+   "text": "PILLARS",
+   "hl": true,
+   "tilt": -2
+  },
+  {
+   "t0": 21.207,
+   "t1": 21.42,
+   "text": "WERE",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 21.42,
+   "t1": 21.562,
+   "text": "THE",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 21.562,
+   "t1": 22.002,
+   "text": "BUDDHA'S",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 22.002,
+   "t1": 22.902,
+   "text": "FINGERS",
+   "hl": true,
+   "tilt": 0
+  },
+  {
+   "t0": 23.7,
+   "t1": 23.837,
+   "text": "THE",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 23.837,
+   "t1": 24.2,
+   "text": "HAND",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 24.2,
+   "t1": 24.588,
+   "text": "BECOMES",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 24.588,
+   "t1": 24.65,
+   "text": "A",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 24.65,
+   "t1": 25.45,
+   "text": "MOUNTAIN",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 27.553,
+   "t1": 27.726,
+   "text": "AND",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 27.726,
+   "t1": 27.806,
+   "text": "THE",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 27.806,
+   "t1": 28.205,
+   "text": "MONKEY",
+   "hl": true,
+   "tilt": -2
+  },
+  {
+   "t0": 28.205,
+   "t1": 28.617,
+   "text": "KING",
+   "hl": true,
+   "tilt": 1.5
+  },
+  {
+   "t0": 28.617,
+   "t1": 28.777,
+   "text": "IS",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 28.777,
+   "t1": 29.215,
+   "text": "TRAPPED",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 29.215,
+   "t1": 29.588,
+   "text": "BENEATH",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 29.588,
+   "t1": 30.077,
+   "text": "IT",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 30.308,
+   "t1": 30.642,
+   "text": "FOR",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 30.642,
+   "t1": 31.064,
+   "text": "FIVE",
+   "hl": true,
+   "tilt": 1.5
+  },
+  {
+   "t0": 31.064,
+   "t1": 31.413,
+   "text": "HUNDRED",
+   "hl": true,
+   "tilt": -1
+  },
+  {
+   "t0": 31.413,
+   "t1": 32.288,
+   "text": "YEARS",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 36.653,
+   "t1": 37.065,
+   "text": "UNTIL",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 37.065,
+   "t1": 37.132,
+   "text": "A",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 37.132,
+   "t1": 37.411,
+   "text": "MONK",
+   "hl": true,
+   "tilt": -2
+  },
+  {
+   "t0": 37.411,
+   "t1": 37.744,
+   "text": "SETS",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 37.744,
+   "t1": 37.903,
+   "text": "HIM",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 37.903,
+   "t1": 38.645,
+   "text": "FREE",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 41.149,
+   "t1": 41.602,
+   "text": "TOGETHER",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 41.602,
+   "t1": 41.737,
+   "text": "THEY",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 41.737,
+   "t1": 42.044,
+   "text": "WALK",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 42.044,
+   "t1": 42.821,
+   "text": "WEST",
+   "hl": true,
+   "tilt": 1.5
+  },
+  {
+   "t0": 43.348,
+   "t1": 43.829,
+   "text": "EIGHTY-ONE",
+   "hl": true,
+   "tilt": -1
+  },
+  {
+   "t0": 43.829,
+   "t1": 44.716,
+   "text": "TRIALS",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 44.848,
+   "t1": 45.748,
+   "text": "DEMONS",
+   "hl": true,
+   "tilt": 0
+  },
+  {
+   "t0": 45.998,
+   "t1": 46.898,
+   "text": "DESERTS",
+   "hl": true,
+   "tilt": -1.5
+  },
+  {
+   "t0": 47.148,
+   "t1": 48.048,
+   "text": "RIVERS",
+   "hl": true,
+   "tilt": -2
+  },
+  {
+   "t0": 48.854,
+   "t1": 49.072,
+   "text": "AND",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 49.072,
+   "t1": 49.561,
+   "text": "SOMEWHERE",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 49.561,
+   "t1": 49.697,
+   "text": "ON",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 49.697,
+   "t1": 49.955,
+   "text": "THAT",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 49.955,
+   "t1": 50.553,
+   "text": "ROAD",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 50.553,
+   "t1": 50.675,
+   "text": "THE",
+   "hl": false,
+   "tilt": -2
+  },
+  {
+   "t0": 50.675,
+   "t1": 51.137,
+   "text": "MONKEY",
+   "hl": true,
+   "tilt": 1.5
+  },
+  {
+   "t0": 51.137,
+   "t1": 51.327,
+   "text": "WHO",
+   "hl": false,
+   "tilt": -1
+  },
+  {
+   "t0": 51.327,
+   "t1": 51.653,
+   "text": "FOUGHT",
+   "hl": false,
+   "tilt": 2
+  },
+  {
+   "t0": 51.653,
+   "t1": 52.392,
+   "text": "HEAVEN",
+   "hl": true,
+   "tilt": 0
+  },
+  {
+   "t0": 52.658,
+   "t1": 53.181,
+   "text": "LEARNS",
+   "hl": false,
+   "tilt": -1.5
+  },
+  {
+   "t0": 53.181,
+   "t1": 54.081,
+   "text": "PATIENCE",
+   "hl": true,
+   "tilt": -2
+  },
+  {
+   "t0": 55.158,
+   "t1": 55.347,
+   "text": "THE",
+   "hl": false,
+   "tilt": 1.5
+  },
+  {
+   "t0": 55.347,
+   "t1": 55.74,
+   "text": "GREAT",
+   "hl": true,
+   "tilt": -1
+  },
+  {
+   "t0": 55.74,
+   "t1": 56.64,
+   "text": "SAGE",
+   "hl": true,
+   "tilt": 2
+  },
+  {
+   "t0": 57.36,
+   "t1": 57.538,
+   "text": "THE",
+   "hl": false,
+   "tilt": 0
+  },
+  {
+   "t0": 57.538,
+   "t1": 57.985,
+   "text": "MONKEY",
+   "hl": true,
+   "tilt": -1.5
+  },
+  {
+   "t0": 57.985,
+   "t1": 58.77,
+   "text": "KING",
+   "hl": true,
+   "tilt": -2
+  }
+ ],
+ "cards": [
+  {
+   "kind": "title",
+   "t0": 0.0,
+   "t1": 2.2
+  },
+  {
+   "kind": "legend",
+   "t0": 2.3,
+   "t1": 5.6,
+   "text": "FROM THE 16TH-CENTURY NOVEL JOURNEY TO THE WEST"
+  },
+  {
+   "kind": "chip",
+   "t0": 2.3,
+   "t1": 4.6,
+   "text": "THE EDGE OF HEAVEN"
+  },
+  {
+   "kind": "chip",
+   "t0": 27.5,
+   "t1": 30.1,
+   "text": "FIVE ELEMENTS MOUNTAIN"
+  },
+  {
+   "kind": "counter",
+   "t0": 30.2,
+   "t1": 36.4,
+   "label": "YEARS",
+   "keys": [
+    [
+     30.25,
+     0
+    ],
+    [
+     31.8,
+     120
+    ],
+    [
+     33.3,
+     260
+    ],
+    [
+     34.8,
+     400
+    ],
+    [
+     36.0,
+     500
+    ]
+   ]
+  },
+  {
+   "kind": "chip",
+   "t0": 41.0,
+   "t1": 43.2,
+   "text": "THE ROAD WEST"
+  },
+  {
+   "kind": "counter",
+   "t0": 43.2,
+   "t1": 48.4,
+   "label": "TRIALS",
+   "keys": [
+    [
+     43.25,
+     0
+    ],
+    [
+     44.5,
+     18
+    ],
+    [
+     45.7,
+     40
+    ],
+    [
+     46.8,
+     61
+    ],
+    [
+     48.0,
+     81
+    ]
+   ]
+  },
+  {
+   "kind": "chip",
+   "t0": 52.7,
+   "t1": 55.1,
+   "text": "VULTURE PEAK, THE WEST"
+  },
+  {
+   "kind": "name",
+   "t0": 55.4,
+   "t1": 57.5,
+   "a": "NAMED THE",
+   "b": "VICTORIOUS FIGHTING BUDDHA"
+  },
+  {
+   "kind": "end",
+   "t0": 58.9,
+   "t1": 61.4,
+   "text": "Sun Wukong \u2014 the Monkey King. From Journey to the West, 16th century."
+  },
+  {
+   "kind": "black",
+   "t0": 61.4,
+   "t1": 63.6
+  },
+  {
+   "kind": "next",
+   "t0": 61.55,
+   "t1": 63.6,
+   "html": "Follow for<br>more <span class=\"y\">legends</span>"
+  }
+ ],
+ "voice": [
+  {
+   "id": "p01",
+   "file": "audio/v_p01.wav",
+   "at": 2.3,
+   "dur": 1.644,
+   "gain": 1.0
+  },
+  {
+   "id": "p02",
+   "file": "audio/v_p02.wav",
+   "at": 4.35,
+   "dur": 1.534,
+   "gain": 1.0
+  },
+  {
+   "id": "p03",
+   "file": "audio/v_p03.wav",
+   "at": 6.1,
+   "dur": 1.7,
+   "gain": 1.0
+  },
+  {
+   "id": "p04",
+   "file": "audio/v_p04.wav",
+   "at": 8.1,
+   "dur": 1.342,
+   "gain": 1.0
+  },
+  {
+   "id": "p05",
+   "file": "audio/v_p05.wav",
+   "at": 9.75,
+   "dur": 2.324,
+   "gain": 1.0
+  },
+  {
+   "id": "p06",
+   "file": "audio/v_p06.wav",
+   "at": 12.15,
+   "dur": 1.682,
+   "gain": 1.0
+  },
+  {
+   "id": "p07",
+   "file": "audio/v_p07.wav",
+   "at": 14.8,
+   "dur": 1.42,
+   "gain": 1.0
+  },
+  {
+   "id": "p08",
+   "file": "audio/v_p08.wav",
+   "at": 17.0,
+   "dur": 1.443,
+   "gain": 1.0
+  },
+  {
+   "id": "p09",
+   "file": "audio/v_p09.wav",
+   "at": 19.55,
+   "dur": 1.296,
+   "gain": 1.0
+  },
+  {
+   "id": "p10",
+   "file": "audio/v_p10.wav",
+   "at": 21.1,
+   "dur": 1.752,
+   "gain": 1.0
+  },
+  {
+   "id": "p11",
+   "file": "audio/v_p11.wav",
+   "at": 23.6,
+   "dur": 1.731,
+   "gain": 1.0
+  },
+  {
+   "id": "p12",
+   "file": "audio/v_p12.wav",
+   "at": 27.45,
+   "dur": 2.504,
+   "gain": 1.0
+  },
+  {
+   "id": "p13",
+   "file": "audio/v_p13.wav",
+   "at": 30.2,
+   "dur": 1.955,
+   "gain": 0.8
+  },
+  {
+   "id": "p14",
+   "file": "audio/v_p14.wav",
+   "at": 36.55,
+   "dur": 1.954,
+   "gain": 1.0
+  },
+  {
+   "id": "p15",
+   "file": "audio/v_p15.wav",
+   "at": 41.05,
+   "dur": 1.635,
+   "gain": 1.0
+  },
+  {
+   "id": "p16",
+   "file": "audio/v_p16.wav",
+   "at": 43.25,
+   "dur": 1.329,
+   "gain": 1.0
+  },
+  {
+   "id": "p17",
+   "file": "audio/v_p17.wav",
+   "at": 44.75,
+   "dur": 0.905,
+   "gain": 1.0
+  },
+  {
+   "id": "p18",
+   "file": "audio/v_p18.wav",
+   "at": 45.9,
+   "dur": 0.909,
+   "gain": 1.0
+  },
+  {
+   "id": "p19",
+   "file": "audio/v_p19.wav",
+   "at": 47.05,
+   "dur": 0.867,
+   "gain": 1.0
+  },
+  {
+   "id": "p20",
+   "file": "audio/v_p20.wav",
+   "at": 48.75,
+   "dur": 3.553,
+   "gain": 1.0
+  },
+  {
+   "id": "p21",
+   "file": "audio/v_p21.wav",
+   "at": 52.55,
+   "dur": 1.56,
+   "gain": 1.0
+  },
+  {
+   "id": "p22",
+   "file": "audio/v_p22.wav",
+   "at": 55.05,
+   "dur": 1.534,
+   "gain": 1.0
+  },
+  {
+   "id": "p23",
+   "file": "audio/v_p23.wav",
+   "at": 57.25,
+   "dur": 1.426,
+   "gain": 1.0
+  }
+ ],
+ "music": [
+  [
+   "wager",
+   0.0,
+   9.6
+  ],
+  [
+   "leap",
+   9.6,
+   19.2
+  ],
+  [
+   "reveal",
+   19.2,
+   23.4
+  ],
+  [
+   "slam",
+   23.4,
+   27.4
+  ],
+  [
+   "years",
+   27.4,
+   36.4
+  ],
+  [
+   "free",
+   36.4,
+   41.0
+  ],
+  [
+   "journey",
+   41.0,
+   48.4
+  ],
+  [
+   "calm",
+   48.4,
+   55.2
+  ],
+  [
+   "swell",
+   55.2,
+   61.4
+  ],
+  [
+   "out",
+   61.4,
+   63.6
+  ]
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   2.08
+  ],
+  [
+   "whoosh",
+   4.4799999999999995
+  ],
+  [
+   "whoosh",
+   7.08
+  ],
+  [
+   "whoosh",
+   9.48
+  ],
+  [
+   "whoosh",
+   12.08
+  ],
+  [
+   "whoosh",
+   14.48
+  ],
+  [
+   "whoosh",
+   17.08
+  ],
+  [
+   "whoosh",
+   19.08
+  ],
+  [
+   "whoosh",
+   20.88
+  ],
+  [
+   "whoosh",
+   23.279999999999998
+  ],
+  [
+   "whoosh",
+   25.48
+  ],
+  [
+   "whoosh",
+   27.279999999999998
+  ],
+  [
+   "whoosh",
+   36.28
+  ],
+  [
+   "whoosh",
+   38.480000000000004
+  ],
+  [
+   "whoosh",
+   40.88
+  ],
+  [
+   "whoosh",
+   43.080000000000005
+  ],
+  [
+   "whoosh",
+   44.480000000000004
+  ],
+  [
+   "whoosh",
+   45.68
+  ],
+  [
+   "whoosh",
+   46.78
+  ],
+  [
+   "whoosh",
+   52.480000000000004
+  ],
+  [
+   "slam",
+   0.55
+  ],
+  [
+   "gong",
+   0.55
+  ],
+  [
+   "wind_high",
+   2.2
+  ],
+  [
+   "laugh",
+   8.2
+  ],
+  [
+   "somersault",
+   10.0
+  ],
+  [
+   "cloudrush",
+   10.4
+  ],
+  [
+   "somersault",
+   17.4
+  ],
+  [
+   "brush",
+   15.2
+  ],
+  [
+   "brush",
+   15.8
+  ],
+  [
+   "brush",
+   16.4
+  ],
+  [
+   "swell_hit",
+   19.3
+  ],
+  [
+   "rumble",
+   23.4
+  ],
+  [
+   "boom",
+   25.95
+  ],
+  [
+   "debris",
+   26.1
+  ],
+  [
+   "rumble",
+   26.0
+  ],
+  [
+   "bell",
+   30.25
+  ],
+  [
+   "wind_cold",
+   30.2
+  ],
+  [
+   "birds",
+   31.8
+  ],
+  [
+   "rain",
+   33.3
+  ],
+  [
+   "birds",
+   34.8
+  ],
+  [
+   "chirp",
+   35.4
+  ],
+  [
+   "paper",
+   37.6
+  ],
+  [
+   "burst",
+   38.85
+  ],
+  [
+   "boom_soft",
+   38.85
+  ],
+  [
+   "chime",
+   40.2
+  ],
+  [
+   "staff",
+   44.9
+  ],
+  [
+   "poof",
+   45.2
+  ],
+  [
+   "wind_hot",
+   45.8
+  ],
+  [
+   "water",
+   46.9
+  ],
+  [
+   "birds_eve",
+   48.4
+  ],
+  [
+   "doors",
+   52.8
+  ],
+  [
+   "choir",
+   53.4
+  ],
+  [
+   "bell",
+   55.3
+  ],
+  [
+   "wind_high",
+   57.6
+  ],
+  [
+   "boom",
+   61.4
+  ]
+ ]
+}
