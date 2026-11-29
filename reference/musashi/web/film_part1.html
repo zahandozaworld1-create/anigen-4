@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Musashi Part 1</title>
+<style>
+@font-face{font-family:Pop;src:url(/node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2) format('woff2');font-weight:700}
+@font-face{font-family:Pop;src:url(/node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2) format('woff2');font-weight:800}
+@font-face{font-family:Pop;src:url(/node_modules/@fontsource/poppins/files/poppins-latin-900-normal.woff2) format('woff2');font-weight:900}
+html,body{margin:0;background:#000;overflow:hidden;width:1080px;height:1920px}
+canvas{position:absolute;left:0;top:0}
+.o{position:absolute;left:0;right:0;text-align:center;font-family:Pop,sans-serif;color:#fff;paint-order:stroke fill;white-space:nowrap;transform-origin:50% 50%;display:none}
+#cap{top:56%;font-weight:800;font-size:124px;line-height:1;-webkit-text-stroke:24px #15151a;letter-spacing:1px;filter:drop-shadow(0 9px 0 rgba(0,0,0,.30)) drop-shadow(0 0 18px rgba(0,0,0,.3))}
+#cap.hl{color:#ffd21f}
+#title{top:30%;filter:drop-shadow(0 12px 0 rgba(0,0,0,.4)) drop-shadow(0 0 40px rgba(0,0,0,.5))}
+#title .big{display:block;font-weight:900;font-size:188px;line-height:.95;-webkit-text-stroke:30px #120e0c;color:#fff6ea;letter-spacing:6px}
+#title .sub{display:block;margin-top:22px;font-weight:800;font-size:60px;-webkit-text-stroke:14px #120e0c;color:#ffd21f;letter-spacing:6px}
+#title .pill{display:inline-block;margin-top:30px;padding:10px 44px;border-radius:999px;background:#c8231e;font-weight:900;font-size:70px;-webkit-text-stroke:0;color:#fff;transform:rotate(-4deg);box-shadow:0 10px 0 rgba(0,0,0,.35)}
+#chip{top:8.5%}
+#chip span{display:inline-block;padding:14px 36px;border-radius:22px;background:rgba(14,12,14,.78);font-weight:800;font-size:54px;color:#ffd21f;letter-spacing:3px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#legend{top:14.2%}
+#legend span{display:inline-block;padding:8px 24px;border-radius:14px;background:rgba(255,255,255,.88);font-weight:800;font-size:30px;color:#1a1414;letter-spacing:3px;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+#counter{top:23%;left:auto;right:56px;text-align:right}
+#counter .lab{display:block;font-weight:800;font-size:34px;color:#ffd21f;letter-spacing:6px;-webkit-text-stroke:9px #15151a}
+#counter .num{display:block;font-weight:900;font-size:120px;line-height:1;-webkit-text-stroke:22px #15151a;filter:drop-shadow(0 8px 0 rgba(0,0,0,.35))}
+#ghost{top:20%;font-weight:900;font-size:120px;line-height:1.05;color:rgba(255,255,255,.92);letter-spacing:10px;white-space:normal;padding:0 40px;
+   text-shadow:0 0 40px rgba(255,190,110,.65),0 0 90px rgba(255,140,60,.45);-webkit-text-stroke:0}
+#ghost .y{color:#ffd21f}
+#name{top:24%;filter:drop-shadow(0 10px 0 rgba(0,0,0,.4))}
+#name .a{display:block;font-weight:800;font-size:74px;-webkit-text-stroke:16px #120e0c;letter-spacing:12px}
+#name .b{display:block;font-weight:900;font-size:150px;line-height:1;-webkit-text-stroke:26px #120e0c;color:#ffd21f;letter-spacing:8px}
+#endtxt{top:66%;font-weight:800;font-size:74px;line-height:1.15;-webkit-text-stroke:18px #120e0c;white-space:normal;padding:0 80px;filter:drop-shadow(0 8px 0 rgba(0,0,0,.4))}
+#black{top:0;bottom:0;background:#000}
+#part2{top:46%}
+#part2 span{display:inline-block;padding:18px 56px;border-radius:999px;background:#ffd21f;color:#111;font-weight:900;font-size:100px;transform:rotate(-3deg);box-shadow:0 12px 0 rgba(0,0,0,.4)}
+#next{top:36%;font-weight:900;font-size:72px;color:#fff;letter-spacing:4px}
+</style></head>
+<body>
+<div id="cap" class="o"></div>
+<div id="title" class="o"><span class="big">MUSASHI</span><span class="sub">THE UNDEFEATED</span><span class="pill">PART 1</span></div>
+<div id="chip" class="o"><span></span></div>
+<div id="legend" class="o"><span>ACCORDING TO LEGEND</span></div>
+<div id="counter" class="o"><span class="lab">DUELS</span><span class="num">0</span></div>
+<div id="ghost" class="o"></div>
+<div id="name" class="o"><span class="a">MIYAMOTO</span><span class="b">MUSASHI</span></div>
+<div id="endtxt" class="o"></div>
+<div id="black" class="o"></div>
+<div id="next" class="o"></div>
+<div id="part2" class="o"><span>PART 2 SOON</span></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="/web/film_part1.js"></script>
+</body></html>

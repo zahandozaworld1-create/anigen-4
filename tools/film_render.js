@@ -7,7 +7,7 @@ const [mode, a1, a2, a3] = process.argv.slice(2);
   p.on('console', (m) => { if (!/GPU stall|THREE.WebGLRenderer|Shader Error/.test(m.text())) console.log('page:', m.text().slice(0, 300)); });
   p.on('pageerror', (e) => console.log('pageerror:', e.message));
   const sub = mode === 'stills' ? (a3 || 1) : (a2 || 1);
-  await p.goto(`http://127.0.0.1:8765/web/film.html?sub=${sub}&tl=${encodeURIComponent(process.env.TL || "/parts/part-1/timeline.json")}`);
+  await p.goto(`http://127.0.0.1:8765/web/${process.env.PAGE || 'film.html'}?sub=${sub}&tl=${encodeURIComponent(process.env.TL || "/parts/part-1/timeline.json")}`);
   await p.waitForFunction('window.ready || window.setupError');
   const err = await p.evaluate('window.setupError'); if (err) { console.log(err); process.exit(1); }
   if (mode === 'stills') {

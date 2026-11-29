@@ -69,3 +69,9 @@ Every session starts with its background tools active: **OmniRoute** (started by
 is down), the **agent-skills** plugin (use its planning skill), and **graphify** (run `/graphify .` or
 `graphify update .` on this repo first so the knowledge graph is available; if graphify is missing, install it with
 `uv tool install graphifyy && graphify install`).
+
+## Project-specific overrides
+- Music, SFX, place chips and title text come from this project's briefs in `prompts/` (they replace the MUSASHI
+  examples above, such as taiko/shamisen or "KYOTO, 1604").
+- Start from `reference/musashi/` (jointed fluid rig, effects system, natural-voice tools) and build this project's own
+  characters, sets and shots from it.
