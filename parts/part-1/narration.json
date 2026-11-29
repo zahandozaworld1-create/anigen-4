@@ -1,0 +1,21 @@
+{"voice": "en-US-ChristopherNeural", "pitch": "-8Hz",
+ "phrases": [
+  {"id": "p01", "text": "On a mountain at the edge of the world,", "rate": "+2%", "pause": 0.1},
+  {"id": "p02", "text": "a stone egg cracks open.", "rate": "-4%", "pause": 0.45},
+  {"id": "p03", "text": "Out climbs a monkey.", "rate": "+0%", "pause": 0.5},
+  {"id": "p04", "text": "He leaps through a waterfall...", "rate": "+4%", "pause": 0.3},
+  {"id": "p05", "text": "and becomes king of the monkeys.", "rate": "+2%", "pause": 0.45},
+  {"id": "p06", "text": "But one day, he realises even kings die.", "rate": "-8%", "pause": 1.0},
+  {"id": "p07", "text": "So he crosses the ocean to find a master...", "rate": "+4%", "pause": 0.25},
+  {"id": "p08", "text": "and learns seventy-two transformations.", "rate": "+2%", "pause": 0.5},
+  {"id": "p09", "text": "He steals a weapon from the Dragon King.", "rate": "+4%", "pause": 0.2},
+  {"id": "p10", "text": "A staff that grows to the size of a mountain.", "rate": "-2%", "pause": 0.5},
+  {"id": "p11", "text": "Heaven offers him a job...", "rate": "+2%", "pause": 0.35},
+  {"id": "p12", "text": "minding the horses.", "rate": "-6%", "pause": 0.45},
+  {"id": "p13", "text": "He is insulted.", "rate": "+4%", "pause": 0.4},
+  {"id": "p14", "text": "He eats the peaches of immortality.", "rate": "+2%", "pause": 0.45},
+  {"id": "p15", "text": "He calls himself the Great Sage, equal to Heaven.", "rate": "-6%", "pause": 1.0},
+  {"id": "p16", "text": "And when Heaven sends an army...", "rate": "+4%", "pause": 0.3},
+  {"id": "p17", "text": "he beats all of them.", "rate": "+0%", "pause": 0.9},
+  {"id": "p18", "text": "Then the Buddha offered him a bet...", "rate": "-12%", "pause": 0.0}
+ ]}

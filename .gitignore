@@ -5,3 +5,8 @@ out/
 parts/*/audio/*.wav
 *.log
 __pycache__/
+graphify-out/
+assets/
+frames/
+parts/part-1/audio/
+parts/part-1/audition/

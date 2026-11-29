@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}canvas{position:absolute;left:0;top:0}</style></head><body>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { V, scene, camera, composer, load, prep, applyLook, LOOKS, updateCameraFX, bokeh } from '/web/film_part1_lib/engine.js';
+import { makeRig, pose, P, setFace, tailPose } from '/web/film_part1_lib/rig.js';
+const Q = new URLSearchParams(location.search); const files = (Q.get('f') || 'wukong').split(',');
+const objs = [];
+for (const [i, f] of files.entries()) { const g = prep(await load('/assets/monkey1/' + f + '.glb'), { rim: true }); g.position.x = (i - (files.length - 1) / 2) * (+Q.get('sp') || 1.4); scene.add(g); objs.push(g); }
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(50, 50), new THREE.MeshStandardMaterial({ color: '#7a9a50' })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+applyLook(LOOKS.day, V(0, 1, 0), 6);
+window.view = (yaw, face, dist = 3.2, h = 1.0, look = 0.9, fov = 40) => {
+  for (const g of objs) { g.rotation.y = yaw; try { const r = makeRig(g); if (face) setFace(r, face); pose(r, P({})); tailPose(r, 0, { curl: 0.7 }); } catch (e) {} }
+  camera.fov = fov; camera.position.set(0, h, dist); camera.lookAt(0, look, 0); camera.updateProjectionMatrix(); camera.updateMatrixWorld(true);
+  bokeh.uniforms.aperture.value = 0.0001; updateCameraFX(); composer.render(); };
+window.ready = true;
+</script></body></html>
