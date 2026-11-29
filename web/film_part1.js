@@ -23,7 +23,7 @@ async function setup() {
   };
   // the pillar glows faintly; the hand glows
   X.props.pillar.traverse((o) => { if (o.isMesh) { o.material = o.material.clone(); o.material.emissive = new THREE.Color('#ffb040'); o.material.emissiveIntensity = 0; X.pillarMats = (X.pillarMats || []).concat(o.material); } });
-  X.props.hand.traverse((o) => { if (o.isMesh) { o.castShadow = false; o.material.emissiveIntensity = 0.8; } });
+  X.props.hand.traverse((o) => { if (o.isMesh) { o.castShadow = false; o.material.emissiveIntensity = 0.3; } });
   X.props.egg.traverse((o) => { if (o.isMesh && /Crack/.test(o.name)) { o.material.emissiveIntensity = 3; X.crackMat = o.material; } });
   X.crowds = {};
   for (const [k, f, n] of [['mkAc', 'statue_monkey_a_cheer', 8], ['mkBc', 'statue_monkey_b_cheer', 8], ['mkCc', 'statue_monkey_c_cheer', 8],
@@ -39,6 +39,7 @@ async function setup() {
   X.beams = makeBeams(8);
   X.glows = makeGlows(8);
   // simple cloud trail / speed puff texture planes reuse fxsys puffs
+  X.sets.mountain.children.forEach((c) => { if (/^K\d+/.test(c.name) && Math.hypot(c.position.x - 80, c.position.z) < 18) c.visible = false; });
   const rc = new THREE.Raycaster(); rc.set(V(0, 50, 0), V(0, -1, 0)); const er = X.sets.mountain.getObjectByName('EggRock');
   X.sets.mountain.visible = true; X.sets.mountain.updateMatrixWorld(true); const hit = rc.intersectObject(er, true)[0]; X.eggTop = hit ? hit.point.y : 0.8; X.sets.mountain.visible = false;
   await document.fonts.ready;

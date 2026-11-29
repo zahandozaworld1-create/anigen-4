@@ -272,16 +272,16 @@ export const LOOKS = {
 Object.assign(LOOKS, {
   mountain: { top: '#4f86cf', mid: '#a6c6e6', hor: '#f4e8d2', fog: '#c6d6d4', dens: 0.0060, base: 0, fall: 0.05, haze: 0.0009, sun: [0.55, 0.42, -0.6], sunC: '#fff0d4', sunI: 3.2, hs: '#cfe0ff', hg: '#5a6a3a', hI: 1.0, exp: 1.02,
               lift: [0.01, 0.02, 0.03], gain: [1.04, 1.01, 0.95], sat: 1.14, rim: '#fff0d0', rimA: 0.35, rays: 0.5, flare: 0.4, cloud: 0.55, env: 0.4 },
-  heaven:   { top: '#6c96dc', mid: '#d4e2f6', hor: '#fff1d6', fog: '#f6ecd8', dens: 0.0042, base: -4, fall: 0.04, haze: 0.0008, sun: [0.4, 0.38, -0.7], sunC: '#ffe2a6', sunI: 3.6, hs: '#fff4e0', hg: '#d8c8a8', hI: 1.15, exp: 1.04,
-              lift: [0.03, 0.025, 0.01], gain: [1.08, 1.02, 0.9], sat: 1.12, rim: '#ffd890', rimA: 0.55, rays: 0.75, flare: 0.65, cloud: 0.6, env: 0.5 },
+  heaven:   { top: '#6c96dc', mid: '#d4e2f6', hor: '#fff1d6', fog: '#f6ecd8', dens: 0.0042, base: -4, fall: 0.04, haze: 0.0008, sun: [0.4, 0.38, -0.7], sunC: '#ffe2a6', sunI: 2.8, hs: '#fff4e0', hg: '#d8c8a8', hI: 1.0, exp: 0.92,
+              lift: [0.03, 0.025, 0.01], gain: [1.08, 1.02, 0.9], sat: 1.12, rim: '#ffd890', rimA: 0.55, rays: 0.5, flare: 0.4, cloud: 0.6, env: 0.5, raysThr: 0.97, bloomThr: 2.6 },
   under:    { top: '#0c5a7c', mid: '#177488', hor: '#1f7f86', fog: '#16687a', dens: 0.030, base: 30, fall: 0.01, haze: 0.004, sun: [0.15, 1.0, -0.25], sunC: '#bff4ff', sunI: 2.4, hs: '#7fe0e8', hg: '#2a5a50', hI: 1.25, exp: 1.08,
               lift: [0.0, 0.03, 0.05], gain: [0.86, 1.04, 1.06], sat: 1.12, rim: '#9ff0ff', rimA: 0.6, rays: 0.8, flare: 0.0, cloud: 0.0, env: 0.35 },
   cave:     { top: '#1a1a22', mid: '#2a2a30', hor: '#3a3632', fog: '#2c2a2c', dens: 0.010, base: 0, fall: 0.05, haze: 0.002, sun: [0.2, 0.3, 1.0], sunC: '#cfe8ff', sunI: 0.0, hs: '#8a9ab8', hg: '#4a3a2a', hI: 0.9, exp: 1.2,
               lift: [0.02, 0.02, 0.04], gain: [1.06, 0.98, 0.9], sat: 1.05, rim: '#a8d8ff', rimA: 0.7, rays: 0.0, flare: 0.0, cloud: 0.0, env: 0.25 },
   sea:      { top: '#3e74c4', mid: '#94b8e0', hor: '#efe4d2', fog: '#c4d0da', dens: 0.0030, base: 0, fall: 0.04, haze: 0.0006, sun: [0.3, 0.3, -0.9], sunC: '#ffe8c8', sunI: 3.2, hs: '#c8d8f0', hg: '#4a5a6a', hI: 1.0, exp: 1.02,
               lift: [0.01, 0.015, 0.03], gain: [1.04, 1.0, 0.96], sat: 1.1, rim: '#ffe8c8', rimA: 0.35, rays: 0.5, flare: 0.55, cloud: 0.6, env: 0.4 },
-  sky:      { top: '#4a6fc8', mid: '#e0b48a', hor: '#ffd49a', fog: '#f0c89a', dens: 0.0035, base: -6, fall: 0.03, haze: 0.0008, sun: [-0.5, 0.2, -0.8], sunC: '#ffc070', sunI: 3.6, hs: '#ffe0c0', hg: '#c09070', hI: 1.0, exp: 1.04,
-              lift: [0.04, 0.02, 0.02], gain: [1.1, 1.0, 0.86], sat: 1.15, rim: '#ffb860', rimA: 0.7, rays: 0.8, flare: 0.7, cloud: 0.6, env: 0.45 },
+  sky:      { top: '#4a6fc8', mid: '#e0b48a', hor: '#ffd49a', fog: '#f0c89a', dens: 0.0035, base: -6, fall: 0.03, haze: 0.0008, sun: [-0.5, 0.2, -0.8], sunC: '#ffc070', sunI: 2.8, hs: '#ffe0c0', hg: '#c09070', hI: 0.9, exp: 0.92,
+              lift: [0.04, 0.02, 0.02], gain: [1.1, 1.0, 0.86], sat: 1.15, rim: '#ffb860', rimA: 0.7, rays: 0.4, flare: 0.35, cloud: 0.6, env: 0.45, raysThr: 0.97, bloomThr: 2.6 },
 });
 // sky-only environment map (for water / lacquer reflections), rebuilt when the look changes
 const skyScene = new THREE.Scene(); let skyEnvRT = null;
@@ -301,7 +301,7 @@ export function applyLook(L, center, extent = 20, over = {}) {
   renderer.toneMappingExposure = L.exp; scene.environmentIntensity = L.env ?? 0.35;
   const g = grade.uniforms; g.lift.value.setRGB(...L.lift); g.gain.value.setRGB(...L.gain); g.sat.value = L.sat; g.flareCol.value.set(L.sunC);
   U.rimCol.value.set(L.rim); U.rimAmt.value = L.rimA;
-  rays.u.col.value.set(L.sunC);
+  rays.u.col.value.set(L.sunC); rays.u.thr.value = L.raysThr ?? 0.75; bloom.threshold = L.bloomThr ?? 0.92;
   sun.target.position.copy(center); sun.position.copy(center).addScaledVector(sd, 150);
   const sc = sun.shadow.camera; sc.left = sc.bottom = -extent; sc.right = sc.top = extent; sc.near = 1; sc.far = 320; sc.updateProjectionMatrix();
   rimLight.intensity = 0; fireLight.intensity = 0; lampLights.forEach((l) => (l.intensity = 0));
